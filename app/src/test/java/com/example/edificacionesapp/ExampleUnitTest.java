@@ -1,4 +1,4 @@
-package com.example.loginsample;
+package com.example.edificacionesapp;
 
 import org.junit.Test;
 

@@ -1,3 +1,55 @@
 <resources>
-    <string name="app_name">LoginSample</string>
+    <string name="app_name">Edificaciones Históricas</string>
+
+    <!-- Login -->
+    <string name="login_title">Iniciar Sesión</string>
+    <string name="username_hint">Usuario</string>
+    <string name="password_hint">Contraseña</string>
+    <string name="login_button">Iniciar Sesión</string>
+    <string name="forgot_password">¿Olvidaste tu contraseña?</string>
+    <string name="register_text">¿No tienes cuenta? Regístrate</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_edificaciones">Edificaciones</string>
+    <string name="nav_mapa">Mapa</string>
+    <string name="nav_favoritos">Favoritos</string>
+    <string name="nav_perfil">Perfil</string>
+
+    <!-- Home -->
+    <string name="welcome_message">Bienvenido, %s</string>
+    <string name="featured_buildings">Edificaciones Destacadas</string>
+    <string name="categories">Categorías</string>
+
+    <!-- Lista Edificaciones -->
+    <string name="search_hint">Buscar edificación...</string>
+    <string name="no_results">No se encontraron resultados</string>
+
+    <!-- Detalle -->
+    <string name="year_label">Año:</string>
+    <string name="description_label">Descripción</string>
+    <string name="view_on_map">Ver en el Mapa</string>
+    <string name="add_to_favorites">Agregar a Favoritos</string>
+    <string name="remove_from_favorites">Quitar de Favoritos</string>
+
+    <!-- Perfil -->
+    <string name="edit_profile">Editar Perfil</string>
+    <string name="notifications">Notificaciones</string>
+    <string name="about">Acerca de</string>
+    <string name="logout">Cerrar Sesión</string>
+    <string name="settings">Configuración</string>
+
+    <!-- Mensajes -->
+    <string name="login_success">Inicio de sesión exitoso</string>
+    <string name="login_failed">Credenciales incorrectas</string>
+    <string name="complete_fields">Complete todos los campos</string>
+    <string name="no_favorites_yet">No tienes favoritos aún</string>
+    <string name="added_to_favorites">Agregado a favoritos</string>
+    <string name="removed_from_favorites">Eliminado de favoritos</string>
+
+    <!-- Categorías -->
+    <string name="category_churches">Iglesias</string>
+    <string name="category_museums">Museos</string>
+    <string name="category_palaces">Palacios</string>
+    <string name="category_monuments">Monumentos</string>
 </resources>
