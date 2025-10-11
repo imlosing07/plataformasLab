@@ -1,4 +1,4 @@
-package com.example.loginsample;
+package com.example.edificacionesapp;
 
 import android.content.Context;
 
